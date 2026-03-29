@@ -1,5 +1,6 @@
 const categoryList = document.getElementById('categoryList')
 const cardlist = document.getElementById('cardlist')
+const cards = document.getElementById('cards')
 const modal = document.getElementById('modal')
 const srch = document.getElementById('srch')
 let data = []
