@@ -1,5 +1,6 @@
 const categoryList = document.getElementById('categoryList')
 const cardlist = document.getElementById('cardlist')
+const srch = document.getElementById('srch')
 let data = []
 
 function getCategory() {
@@ -36,4 +37,13 @@ function DataFiltr(name) {
     const result = (name === 'all') ? data : data.filter(item => item.category === name)
     getRender(result)
     console.log(result);
+}
+
+srch.addEventListener('input', (e) => {
+    searchData(e.target.value)
+})
+function searchData(srch){
+    const key = srch.toLowerCase()
+    const search = data.filter(item => item.title.toLowerCase().includes(key))
+    getRender(search)
 }
